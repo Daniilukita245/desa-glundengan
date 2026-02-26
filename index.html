@@ -1,85 +1,68 @@
-* {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-    font-family: Arial, sans-serif;
-}
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Desa Glundengan</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-body {
-    background: #f5f7f8;
-    color: #333;
-}
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
 
-/* ===== NAVBAR ===== */
-.navbar {
-    background: #1b5e20;
-    color: white;
-    padding: 15px 30px;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-}
+<!-- ===== NAVBAR ===== -->
+<nav class="navbar">
+    <div class="logo">Desa Glundengan</div>
+    <ul>
+        <li><a href="#">Beranda</a></li>
+        <li><a href="#">Profil Desa</a></li>
+        <li><a href="#">Layanan</a></li>
+        <li><a href="#">Bencana</a></li>
+        <li><a href="#">Kontak</a></li>
+    </ul>
+</nav>
 
-.navbar ul {
-    list-style: none;
-    display: flex;
-    gap: 20px;
-}
+<!-- ===== HERO ===== -->
+<section class="hero">
+    <h1>Website Resmi Desa Glundengan</h1>
+    <p>
+        <!-- EDIT TEKS DI SINI -->
+        Pusat informasi layanan publik dan kebencanaan Desa Glundengan
+        <!-- SAMPAI SINI -->
+    </p>
+</section>
 
-.navbar a {
-    color: white;
-    text-decoration: none;
-    font-weight: bold;
-}
+<!-- ===== INFO CEPAT ===== -->
+<section class="info">
+    <div class="card">
+        <h3>Profil Desa</h3>
+        <p>
+            <!-- EDIT -->
+            Informasi sejarah, visi misi, dan pemerintahan desa.
+        </p>
+    </div>
 
-/* ===== HERO ===== */
-.hero {
-    background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)),
-                url('https://images.unsplash.com/photo-1500530855697-b586d89ba3ee');
-    background-size: cover;
-    color: white;
-    padding: 80px 20px;
-    text-align: center;
-}
+    <div class="card">
+        <h3>Layanan Publik</h3>
+        <p>
+            <!-- EDIT -->
+            Informasi layanan administrasi dan jam pelayanan.
+        </p>
+    </div>
 
-.hero h1 {
-    font-size: 36px;
-}
+    <div class="card alert">
+        <h3>Status Bencana</h3>
+        <p>
+            <!-- EDIT -->
+            Status Saat Ini: <strong>Waspada</strong>
+        </p>
+    </div>
+</section>
 
-.hero p {
-    margin-top: 10px;
-    font-size: 18px;
-}
+<!-- ===== FOOTER ===== -->
+<footer>
+    <p>© 2026 Pemerintah Desa Glundengan</p>
+</footer>
 
-/* ===== INFO ===== */
-.info {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-    gap: 20px;
-    padding: 40px;
-}
-
-.card {
-    background: white;
-    padding: 20px;
-    border-radius: 10px;
-    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
-}
-
-.card h3 {
-    margin-bottom: 10px;
-    color: #1b5e20;
-}
-
-.alert {
-    border-left: 6px solid orange;
-}
-
-/* ===== FOOTER ===== */
-footer {
-    background: #1b5e20;
-    color: white;
-    text-align: center;
-    padding: 15px;
-    margin-top: 40px;
-}
+</body>
+</html>
